@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-17T20:18:57.253475+00:00",
+  "_captured_run_id": "r_019ed73b9cea7413aa244ee694db8cba",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC PHREG",
+    "Number of Strata",
+    "Convergence Status",
+    "Type I (Sequential) Tests"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

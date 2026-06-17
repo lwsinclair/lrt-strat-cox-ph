@@ -1,0 +1,41 @@
+        The PHREG Procedure        
+
+Criterion                     Value
+----------------------  -----------
+Number of Observations           30
+Number of Events                 25
+Number of Strata                  4
+-2 LOG L                     67.550
+Convergence Status      0 Converged
+
+   Stratum Information    
+
+Stratum Variable  Level   
+----------------  --------
+CLINIC            1       
+CLINIC            2       
+SITE              1       
+SITE              2       
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio     63.6688         2      <.0001
+Wald                  2.0261         2      0.3631
+Score (Log-Rank)      2.6160         2      0.2704
+
+                     Analysis of Maximum Likelihood Estimates                      
+
+Parameter        DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio
+---------  --------  --------  --------------  ----------  ----------  ------------
+DOSE              1   0.00733         0.02336      0.0983      0.7538         1.007
+PRISON_1          1   0.68386         0.51293      1.7775      0.1825         1.982
+
+        Type I (Sequential) Tests         
+
+Effect          DF  Chi-Square  Pr > ChiSq
+--------  --------  ----------  ----------
+DOSE             1      0.4525      0.5011
+PRISON           1      2.2882      0.1304
+

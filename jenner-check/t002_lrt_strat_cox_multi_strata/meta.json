@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_lrt_strat_cox_multi_strata",
+  "source_file": "lrt_strat_cox_ph.sas",
+  "source_blob_sha": "658b652763854130a77d82d0f21e885765c8f924",
+  "source_commit": "aa5852e596fcfab124b51b2a2d2a3a17a0cdb5d4",
+  "tier": "real_data",
+  "notes": "Reduced stratified Cox PH model with TWO stratifying variables (clinic+site), exercising the macro SASGF-2020 multi-strata path; mock 30-row cohort."
+}
